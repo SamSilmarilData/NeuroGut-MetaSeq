@@ -1,6 +1,0 @@
-Name,pathway,enrichment_score,normalized_enrichment_score,nominal_p_value,fdr_q_value,fwer_p_value,tag_percent,gene_percent,leading_edge_genes
-prerank,Interferon_Responsive_Microglia_IRM,-0.7911641234471969,-2.1329913255685042,0.0,0.0,0.0,10/15,14.04%,Ifit1;Irf7;Isg15;Ifit2;Usp18;Stat1;Ifit3;Stat2;Cxcl10;B2m
-prerank,Disease_Associated_Microglia_DAM,-0.5611500490554379,-1.524721728087042,0.03488372093023256,0.06375838926174497,0.08444444444444445,7/17,14.04%,Ctsd;Axl;Cd9;Apoe;Itgax;Ctsl;B2m
-prerank,SCFA_Metabolite_Responsive_Regulon,0.5601214880346507,1.4208604373242886,0.07228915662650602,0.1519302615193026,0.212,3/16,0.08%,Fosb;Llgl2;Clu
-prerank,Microglia_Homeostatic_Signature,-0.4165177750764931,-1.1550103056560272,0.25,0.2684563758389262,0.4488888888888889,6/17,17.95%,Tmem119;Fcrls;Cx3cr1;C1qc;C1qa;C1qb
-prerank,LPS_Acute_Neuroinflammatory_Shock,0.3799439980750162,0.9860335909300492,0.453416149068323,0.4794520547945205,0.816,5/17,15.41%,Tnf;Icam1;Csf3;Nfkbiz;Tnfaip3

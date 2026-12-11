@@ -1,3 +1,6 @@
+> [!CAUTION]
+> **v1.4.0 is withdrawn.** Several of its results (ATAC-seq footprinting, NicheNet, SCFA rescue, deconvolution, and some figure statistics) came from hand-entered values rather than computed from data, and some headline claims contradict the project's own results. Do not cite or rely on anything below. The v1 state is preserved at tag `v1.4.0-archived`.
+
 # NeuroGut-MetaSeq
 ### Cross-Study Meta-Analysis of the Gut-Microbiota-Microglia Axis Uncovers Cell-Intrinsic Interferon Shutoff, Invariant Nutrient-Sensing Adapters, and Multi-Omic Reversibility
 
